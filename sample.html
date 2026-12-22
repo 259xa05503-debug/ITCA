@@ -1,123 +1,238 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alex Rivera — Portfolio</title>
-  <style>
-    :root {
-      --bg: #fafafa;
-      --text: #111111;
-      --muted: #666666;
-      --border: #e2e2e2;
-      --accent: #0055ff;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem;
-    }
-    header { margin-bottom: 3.5rem; }
-    h1 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
-    .subtitle { color: var(--muted); font-size: 1.05rem; margin-top: 0.25rem; }
-    nav { margin-top: 1.25rem; display: flex; gap: 1.25rem; }
-    a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border); transition: 0.2s; }
-    a:hover { color: var(--accent); border-color: var(--accent); }
-    section { margin-bottom: 3rem; }
-    h2 {
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 1.25rem;
-    }
-    .project {
-      padding: 1rem 0;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 1rem;
-    }
-    .project:last-child { border-bottom: 1px solid var(--border); }
-    .project-title { font-weight: 600; }
-    .project-desc { color: var(--muted); font-size: 0.95rem; }
-    .project-year { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
-    .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .skill {
-      font-size: 0.85rem;
-      padding: 0.25rem 0.65rem;
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      color: var(--muted);
-    }
-    footer { color: var(--muted); font-size: 0.85rem; margin-top: 4rem; }
-    @media (max-width: 500px) {
-      .project { flex-direction: column; gap: 0.25rem; }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of jaya prakash - Developer, AI enthusiast and problem solver.">
+    <title>jaya prakash — Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-  <header>
-    <h1>Jaya Prakakash</h1>
-    <p class="subtitle">Frontend Developer & UI Designer building clean web experiences.</p>
-    <nav>
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="mailto:hello@example.com">Email</a>
-      <a href="https://github.com" target="_blank">GitHub</a>
-    </nav>
-  </header>
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">jaya prakash.</a>
 
-  <section id="work">
-    <h2>Selected Work</h2>
-    <div class="project">
-      <div>
-        <div class="project-title"><a href="#">Minimalist Notes App</a></div>
-        <p class="project-desc">Offline-first markdown editor built with vanilla JS.</p>
-      </div>
-      <span class="project-year">2026</span>
-    </div>
-    <div class="project">
-      <div>
-        <div class="project-title"><a href="#">Weather CLI Dashboard</a></div>
-        <p class="project-desc">Real-time weather tracker with zero external dependencies.</p>
-      </div>
-      <span class="project-year">2025</span>
-    </div>
-    <div class="project">
-      <div>
-        <div class="project-title"><a href="#">Typography Scale Tool</a></div>
-        <p class="project-desc">Interactive CSS clamp() generator for responsive fluid type.</p>
-      </div>
-      <span class="project-year">2025</span>
-    </div>
-  </section>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-  <section id="aboutt">
-    <h2>About & Skills</h2>
-    <p style="margin-bottom: 1rem;">
-      I focus on fast, accessible, and maintainable interfaces. Currently open to freelance projects and full-time frontend roles.
-    </p>
-    <div class="skills">
-      <span class="skill">HTML5</span>
-      <span class="skill">CSS3</span>
-      <span class="skill">JavaScript</span>
-      <span class="skill">React</span>
-      <span class="skill">UI Design</span>
-      <span class="skill">Accessibility</span>
-    </div>
-  </section>
+        <span class="nav-status">Available for opportunities</span>
+    </header>
 
-  <footer>
-    <p>© 2026 Alex Rivera. Built with pure HTML & CSS.</p>
-  </footer>
+    <!-- Hero Section -->
+    <main>
+        <section class="hero">
+            <p class="eyebrow">PORTFOLIO / 2026</p>
+
+            <h1>
+                Hello, I'm jaya prakash.<br>
+                <span>I build things for the future.</span>
+            </h1>
+
+            <p class="hero-description">
+                Developer, AI enthusiast and problem solver.
+                I turn ideas into meaningful digital experiences
+                through technology and creative thinking.
+            </p>
+
+            <div class="hero-links">
+                <a href="#projects" class="primary-link">
+                    Explore my work <span>↗</span>
+                </a>
+                <a href="#contact" class="secondary-link">
+                    Get in touch <span>↗</span>
+                </a>
+            </div>
+
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <span>↓</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about" id="about">
+            <p class="section-label">01 / ABOUT</p>
+
+            <div class="section-content">
+                <h2>
+                    Curious mind.<br>
+                    Creative thinking.<br>
+                    <span>Clean execution.</span>
+                </h2>
+
+                <p>
+                    I'm a developer passionate about building
+                    practical solutions using modern technology.
+                    My interests include artificial intelligence,
+                    cybersecurity and software development.
+
+                    I enjoy exploring new ideas, understanding
+                    complex problems and transforming them into
+                    simple, useful applications.
+                </p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section projects" id="projects">
+            <p class="section-label">02 / SELECTED PROJECTS</p>
+
+            <div class="project-list">
+
+                <article class="project">
+                    <div class="project-top">
+                        <span>01 — WEB3 SECURITY</span>
+                        <span>↗</span>
+                    </div>
+
+                    <h2>Risk Lens.</h2>
+
+                    <h3>Making the crypto space safer.</h3>
+
+                    <p>
+                        A crypto scam detection platform designed
+                        to identify suspicious activities, analyze
+                        potential risks and help users recognize
+                        fraudulent crypto projects before they invest.
+                    </p>
+
+                    <div class="tags">
+                        <span>Crypto Security</span>
+                        <span>Fraud Detection</span>
+                        <span>Risk Analysis</span>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-top">
+                        <span>02 — SMART TOURISM</span>
+                        <span>↗</span>
+                    </div>
+
+                    <h2>Tourism Guide.</h2>
+
+                    <h3>Explore more. Experience better.</h3>
+
+                    <p>
+                        A smart tourism platform that helps travelers
+                        discover destinations, explore local attractions,
+                        plan personalized itineraries and find useful
+                        travel information. Bringing destinations,
+                        experiences and travelers together in one place.
+                    </p>
+
+                    <div class="tags">
+                        <span>Travel Technology</span>
+                        <span>Smart Discovery</span>
+                        <span>Itinerary Planning</span>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-top">
+                        <span>03 — CYBERSECURITY</span>
+                        <span>↗</span>
+                    </div>
+
+                    <h2>Adaptive Network Defence.</h2>
+
+                    <h3>Defending networks through adaptation.</h3>
+
+                    <p>
+                        A network defence system designed to detect
+                        network scanning activities, monitor suspicious
+                        traffic and adapt defensive responses to reduce
+                        exposure to reconnaissance and unauthorized
+                        network probing.
+                    </p>
+
+                    <div class="tags">
+                        <span>Network Security</span>
+                        <span>Threat Detection</span>
+                        <span>Adaptive Defence</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills" id="skills">
+            <p class="section-label">03 / EXPERTISE</p>
+
+            <div class="section-content">
+                <h2>Things I work with.</h2>
+
+                <div class="skills-grid">
+                    <div>
+                        <span>01</span>
+                        <h3>Programming</h3>
+                        <p>Python · Java · C · SQL</p>
+                    </div>
+
+                    <div>
+                        <span>02</span>
+                        <h3>Web Development</h3>
+                        <p>HTML · CSS · JavaScript</p>
+                    </div>
+
+                    <div>
+                        <span>03</span>
+                        <h3>Artificial Intelligence</h3>
+                        <p>Machine Learning · RAG · AI Tools</p>
+                    </div>
+
+                    <div>
+                        <span>04</span>
+                        <h3>Cybersecurity</h3>
+                        <p>Network Security · Threat Detection</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <p class="section-label">04 / CONTACT</p>
+
+            <div class="contact-content">
+                <p class="eyebrow">HAVE SOMETHING IN MIND?</p>
+
+                <h2>
+                    Let's build<br>
+                    <span>something great.</span>
+                </h2>
+
+                <a href="mailto:your-email@example.com" class="contact-link">
+                    Get in touch ↗
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">jaya prakash.</a>
+
+        <div class="social-links">
+            <a href="https://github.com/" target="_blank"
+               rel="noopener noreferrer">GitHub ↗</a>
+
+            <a href="https://linkedin.com/" target="_blank"
+               rel="noopener noreferrer">LinkedIn ↗</a>
+
+            <a href="mailto:your-email@example.com">Email ↗</a>
+        </div>
+
+        <p>© 2026 jaya prakash. ALL RIGHTS RESERVED.</p>
+    </footer>
 
 </body>
 </html>
